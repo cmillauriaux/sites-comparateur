@@ -8,11 +8,11 @@ export default {
   currency: 'EUR',
   location: 'France',
   editorialReference: 'Les Numériques',
-  shortDescription: "Tests, comparatifs et guides d'achat indépendants pour le petit électroménager et les ustensiles de cuisine.",
-  longDescription: "CuisineExpert est un guide d'achat indépendant qui teste et compare le petit électroménager et les ustensiles de cuisine vendus en France. Toutes nos sélections s'appuient sur des sources vérifiées (Que Choisir, Les Numériques, Labo Maison, retailers officiels).",
+  shortDescription: "Avis, comparatifs et guides d'achat indépendants pour le petit électroménager et les ustensiles de cuisine.",
+  longDescription: "CuisineExpert est un guide d'achat indépendant qui compare, à partir d'essais publiés et de fiches techniques, le petit électroménager et les ustensiles de cuisine vendus en France. Toutes nos sélections s'appuient sur des sources vérifiées (Que Choisir, Les Numériques, Labo Maison, retailers officiels).",
 
   heroTitle: ["Le guide d'achat indépendant", 'du petit électroménager de cuisine'],
-  heroBlurb: "Le bon robot, la bonne friteuse, la bonne machine à café — sans lire 40 fiches produit. Tests, comparatifs et guides d'achat indépendants.",
+  heroBlurb: "Le bon robot, la bonne friteuse, la bonne machine à café — sans lire 40 fiches produit. Avis, comparatifs et guides d'achat indépendants.",
 
   keywords: {
     minVolume: 500,
@@ -93,14 +93,6 @@ export default {
   affiliatePrograms: ['amazon-fr', 'awin-darty', 'awin-boulanger', 'awin-fnac'],
 
   social: {},
-
-  author: {
-    name: 'Claire Vasseur',
-    role: 'Rédactrice en chef — ancienne cheffe pâtissière',
-    bio: "Dix ans en cuisine professionnelle (pâtisserie de restaurant étoilé puis chef pâtissière indépendante) avant de passer côté presse spécialisée. Spécialisée dans le petit électroménager qui travaille — robots pâtissiers, mixeurs, machines à café à grain. Ses sélections privilégient la durabilité, la disponibilité des pièces détachées et le rendement réel plutôt que les modes.",
-    photo: '/images/team/claire-vasseur.jpg',
-    // linkedinUrl: 'https://www.linkedin.com/in/claire-vasseur-patissiere/',
-  },
 
   umami: {
     host: 'https://vps-4db95b47.vps.ovh.net',

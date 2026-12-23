@@ -57,7 +57,7 @@ const strings = {
 
     // AffiliateDisclosure
     disclosureLabel: "Liens d'affiliation",
-    disclosureBody:  "cette page contient des liens d'affiliation. Si vous achetez via ces liens, nous percevons une commission sans surcoût pour vous. C'est notre seul modèle de financement : nous ne vendons pas d'espace publicitaire aux fabricants et ne facturons aucun test, ce qui garantit notre indépendance éditoriale.",
+    disclosureBody:  "cette page contient des liens d'affiliation. Si vous achetez via ces liens, nous percevons une commission sans surcoût pour vous. C'est notre seul modèle de financement : nous ne vendons pas d'espace publicitaire aux fabricants et ne facturons aucun avis, ce qui garantit notre indépendance éditoriale.",
 
     // Header / Footer / nav
     home:            'Accueil',
@@ -77,20 +77,20 @@ const strings = {
 
     // Index + list pages
     ctaComparisons:  'Voir les comparatifs',
-    ctaReviews:      'Voir les tests',
+    ctaReviews:      'Voir les avis',
     sectionGuides:   "Guides d'achat",
     noArticles:      'Aucun article publié pour le moment.',
     allComparisons:  'Tous les comparatifs',
-    allReviews:      'Tous les tests',
+    allReviews:      'Tous les avis',
     allGuides:       "Guides d'achat",
     latestPrefix:     'Derniers',
-    homeTitleSuffix: "Tests, comparatifs et guides d'achat",
+    homeTitleSuffix: "Avis, comparatifs et guides d'achat",
     pageComparisonsIntro:
       "Les critères qui comptent, une sélection resserrée, un tableau pour comparer en un coup d'œil et une recommandation argumentée.",
     pageReviewsIntro:
       'Chaque sélection est appuyée par au minimum 3 sources vérifiées. La note éditoriale est une moyenne pondérée selon nos critères de sélection.',
     noComparisons:   'Aucun comparatif publié pour le moment.',
-    noReviews:       'Aucun test publié pour le moment.',
+    noReviews:       'Aucun avis publié pour le moment.',
     noGuides:        'Aucun guide publié pour le moment.',
   },
 

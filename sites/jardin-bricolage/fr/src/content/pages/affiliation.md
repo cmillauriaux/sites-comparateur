@@ -16,7 +16,7 @@ JardinGuide.fr est un site indépendant financé exclusivement par l'**affiliati
 
 - **Pas de contrepartie pour un avis positif** — nous ne sommes payés que sur la vente, pas sur l'avis.
 - **Toutes nos informations sont sourcées** — chaque article cite les sources consultées (Que Choisir, Les Numériques, fiches produit officielles).
-- **Notes calculées, pas inventées** — la note finale d'un test est toujours la moyenne pondérée des notes par critère, qui sont elles-mêmes appuyées sur les sources.
+- **Notes calculées, pas inventées** — la note finale d'un avis est toujours la moyenne pondérée des notes par critère, qui sont elles-mêmes appuyées sur les sources.
 - **Articles signalés** — chaque article comportant des liens d'affiliation l'indique clairement en en-tête.
 
 ## Identification des liens

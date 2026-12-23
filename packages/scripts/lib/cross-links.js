@@ -9,7 +9,7 @@
  *
  * Three patches per avis-ship:
  *   1. Comparatif: callout right under the ProductCard for the reviewed
- *      product. "Notre test détaillé : [...]" pointing at the avis URL.
+ *      product. "Notre avis détaillé : [...]" pointing at the avis URL.
  *   2. Pillar guide: transition callout near the end of the body
  *      (between "Profils d'usage" and "FAQ" or before "En résumé").
  *
@@ -49,7 +49,7 @@ function stripExistingCallout(content, avisUrl) {
 }
 
 /**
- * Inject a "Notre test détaillé" callout into the comparatif's body, right
+ * Inject a "Notre avis détaillé" callout into the comparatif's body, right
  * after the <ProductCard ... /> whose `name="..."` matches `productName`.
  * Returns the new content. Strip-and-replace: an older callout (matched by
  * the avisUrl marker) is removed first so wording updates propagate.
@@ -68,9 +68,9 @@ export function injectAvisCalloutInComparatif(content, { productName, avisUrl, m
 
   const isFr = market === 'fr';
   const linkText = isFr
-    ? `Lire notre test complet — ${productName}`
+    ? `Lire notre avis complet — ${productName}`
     : `Read our full review — ${productName}`;
-  const calloutPrefix = isFr ? 'Notre test détaillé' : 'Our detailed review';
+  const calloutPrefix = isFr ? 'Notre avis détaillé' : 'Our detailed review';
   // Marker sits on its own line ABOVE the blockquote — JSX comments render
   // to nothing, blockquote then opens cleanly.
   const callout = `\n\n${marker}\n> 📝 **${calloutPrefix}** : [${linkText}](${avisUrl})\n`;
@@ -97,7 +97,7 @@ export function injectAvisCalloutInGuide(content, { productName, avisUrl, market
   const linkLabel = isFr
     ? `Lire notre avis complet sur le ${productName}`
     : `Read our full review of the ${productName}`;
-  const prefix = isFr ? '💡 **Notre test du modèle phare**' : '💡 **Our review of the standout pick**';
+  const prefix = isFr ? '💡 **Notre avis sur le modèle phare**' : '💡 **Our review of the standout pick**';
   const tail = isFr
     ? ' — utile pour comparer les notes par critère avant achat.'
     : ' — handy to compare per-criterion scores before buying.';

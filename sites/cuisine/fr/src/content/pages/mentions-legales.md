@@ -18,7 +18,7 @@ Cédric Millauriaux
 
 ## Propriété intellectuelle
 
-L'ensemble des contenus rédactionnels (articles, comparatifs, tests) publiés sur ce site sont la propriété exclusive de l'éditeur. Toute reproduction sans autorisation est interdite.
+L'ensemble des contenus rédactionnels (articles, comparatifs, avis) publiés sur ce site sont la propriété exclusive de l'éditeur. Toute reproduction sans autorisation est interdite.
 
 Les marques, logos et noms de produits cités appartiennent à leurs propriétaires respectifs.
 
@@ -28,7 +28,7 @@ Ce site contient des liens d'affiliation. Voir notre [politique d'affiliation](/
 
 ## Limitation de responsabilité
 
-Les contenus (tests, comparatifs, guides) sont fournis à titre d'information et
+Les contenus (avis, comparatifs, guides) sont fournis à titre d'information et
 reflètent une opinion éditoriale indépendante. Les prix et disponibilités sont
 donnés à titre indicatif et peuvent évoluer ; seul le prix affiché sur le site
 du marchand au moment de l'achat fait foi. L'éditeur ne saurait être tenu

@@ -8,12 +8,12 @@ export default {
   currency: 'EUR',
   location: 'France',
   editorialReference: 'Les Numériques',
-  shortDescription: 'Tests, comparatifs et guides d\'achat pour le jardin et le bricolage.',
-  longDescription: 'JardinGuide est un guide d\'achat indépendant qui teste et compare les outils de jardin et de bricolage les plus populaires en France. Tous nos avis sont étayés par des sources vérifiées (Que Choisir, Les Numériques, retailers officiels).',
+  shortDescription: 'Avis, comparatifs et guides d\'achat pour le jardin et le bricolage.',
+  longDescription: 'JardinGuide est un guide d\'achat indépendant qui compare, à partir d\'essais publiés et de fiches techniques, les outils de jardin et de bricolage les plus populaires en France. Tous nos avis sont étayés par des sources vérifiées (Que Choisir, Les Numériques, retailers officiels).',
 
   // Niche-specific marketing copy used on the homepage hero (line break = <br/>).
   heroTitle: ['Le guide d\'achat indépendant', 'du jardin et du bricolage'],
-  heroBlurb: 'Le bon outil au bon prix, sans lire 40 fiches produit. Tests, comparatifs et guides d\'achat indépendants.',
+  heroBlurb: 'Le bon outil au bon prix, sans lire 40 fiches produit. Avis, comparatifs et guides d\'achat indépendants.',
 
   keywords: {
     minVolume: 500,
@@ -101,21 +101,6 @@ export default {
     // instagram: 'https://www.instagram.com/jardinguide',
     // twitter:   'https://twitter.com/jardinguide',
     // linkedin:  'https://www.linkedin.com/company/jardinguide',
-  },
-
-  // Editorial author. Drives the AuthorBio block + JSON-LD `author: Person`
-  // (E-E-A-T signal — hands-on background backs the editorial voice). The
-  // bio MUST stay aligned with the LinkedIn profile referenced below; if the
-  // LinkedIn changes, update both.
-  // TODO: see TODO.md "Author bios — real LinkedIn profile" before launch.
-  // Until LinkedIn exists, keep `linkedinUrl` undefined so we don't ship a
-  // 404 link.
-  author: {
-    name: 'Marc Lefèvre',
-    role: "Rédacteur en chef — ancien paysagiste",
-    bio: "15 ans comme paysagiste indépendant en Île-de-France — j'ai usé plus de tronçonneuses et de tondeuses que je ne peux en compter. Aujourd'hui je teste et je compare plutôt que de pelleter, mais j'apporte le même regard terrain : durabilité, SAV réel, zéro gadget inutile.",
-    photo: '/images/team/marc-lefevre.jpg',
-    // linkedinUrl: 'https://www.linkedin.com/in/marc-lefevre-paysagiste/',  // ← uncomment once the profile is live
   },
 
   // Umami analytics — leave host/websiteId empty to disable on this site.

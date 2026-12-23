@@ -276,10 +276,9 @@ cadence, or affiliation density.
   - **Manual override for testing**: `workflow_dispatch` accepts
     `force_slot` (0-3). The cadence-cli also accepts a CLI invocation
     locally for "will this site publish today?" pre-flight checks.
-- **Author bio integrity.** The `author` block in `site.config.js` is not
-  decorative — Google's quality raters click through to verify identity.
-  Once a `linkedinUrl` is set, it MUST resolve. Don't ship the URL until
-  the LinkedIn profile exists. See `TODO.md` for the open author tasks.
+- **No invented authors.** The `author` block in `site.config.js` is only for
+  a real person who agreed to sign. Without it, articles are signed by the
+  site. Never write that we tested a product: we compare published sources.
 - **Off-page diversification.** Backlinks and social mentions cannot be
   automated by this repo. Tracked in `TODO.md`.
 

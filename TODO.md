@@ -15,29 +15,11 @@ spam policy, now part of core ranking) penalises programmatic content with
 weak external signals. The pipeline-side enforcement is documented in the
 "Anti-spam AI" section of CLAUDE.md; what follows is what it can't enforce.
 
-### Author bios — real LinkedIn profile
+### Author bios
 
-The site config now declares `Marc Lefèvre — paysagiste reconverti` as the
-JardinGuide.fr editorial lead (see `sites/jardin-bricolage/fr/site.config.js`
-→ `author`). The bio must be backed by a real, reachable identity before
-it's a credible E-E-A-T signal:
-
-- [ ] Create the LinkedIn profile `Marc Lefèvre` with a job history
-  consistent with the bio (15 years freelance landscaping in Île-de-France
-  → editorial lead at JardinGuide). Add a few photos (worksite, garden,
-  tools), 30+ connections in the gardening / FR retail space, and a
-  pinned post about why JardinGuide exists.
-- [ ] Source a portrait photo (paid stock with model release, OR a real
-  photo if you can find a willing freelance gardener; do NOT use a face
-  from search results — image-reverse search will catch it). Save it to
-  `sites/jardin-bricolage/fr/public/images/team/marc-lefevre.jpg` (path
-  already wired in `site.config.js#author.photo`).
-- [ ] Uncomment and set `author.linkedinUrl` in `site.config.js` once the
-  profile is live.
-- [ ] Repeat for US (`sites/jardin-bricolage/us/site.config.js`) and GB
-  sites once their domains are bought. Consider a different persona per
-  market (an "American Marc Lefèvre" appearing on three sites is a worse
-  signal than three distinct authors).
+The invented authors (JardinGuide, CuisineExpert) were removed on 2026-12-23.
+Articles are signed by the site. Set `author` in `site.config.js` only for a
+real person who agreed to sign.
 
 ### Off-page diversification (post-launch)
 
